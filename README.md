@@ -40,8 +40,8 @@ Clone the Repository:
 Bash
 git clone <your-repository-url>
 cd sticky-notes-app
-Set Up a Virtual Environment:
 
+Set Up a Virtual Environment:
 Bash
 python -m venv venv
 # Activate on Windows:
